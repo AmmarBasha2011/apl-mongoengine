@@ -1,0 +1,20 @@
+{
+  "name": "mongoengine",
+  "package": "mongoengine",
+  "version": "1.0.0",
+  "title": "مكتبة mongoengine — MongoDB ORM للغة APL",
+  "description": "MongoDB ORM. كلمات عربية للغة APL تلف حزمة mongoengine.",
+  "entry": "mongoengine_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mongoengine"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mongoengine"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mongoengine"
+}
