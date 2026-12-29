@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة mongoengine للغة APL
 
 MongoDB ORM. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mongoengine`.
